@@ -60,6 +60,7 @@ Die Gehirne. Zum Denken, Schreiben, Recherchieren.
 - **[ChatGPT](https://chatgpt.com)** Der Allrounder, den jeder kennt.
 - **[Gemini](https://gemini.google.com)** Tief in Google integriert, riesiges Kontextfenster.
 - **[Perplexity](https://www.perplexity.ai)** Antworten mit Quellen, ersetzt fuer viele die Google-Suche.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
